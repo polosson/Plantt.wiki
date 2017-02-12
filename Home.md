@@ -6,7 +6,7 @@
 
 - [Installation](https://github.com/polosson/Plantt/wiki/Installation)
 - [Usage](https://github.com/polosson/Plantt/wiki/Usage)
-- [Documentation]((http://www.code.polosson.com/Plantt/#doc))
+- [Documentation](http://www.code.polosson.com/Plantt/#doc)
 
 ### Licence
 
