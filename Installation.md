@@ -4,7 +4,7 @@
 
 *todo*
 
-### Manualy
+### Manually
 
 Just import AngularJS, and the Plantt's javacript and CSS files:
 
